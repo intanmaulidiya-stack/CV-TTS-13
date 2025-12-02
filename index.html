@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Intan Maulidiya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="profile-section">
+                <div class="profile-photo">
+                    <img src="intan.jpeg" alt="Foto Intan Maulidiya">
+                </div>
+                <h1>Intan Maulidiya</h1>
+                <p class="nim">F3401241022</p>
+            </div>
+
+            <div class="sidebar-section">
+                <h2>Biodata</h2>
+                <div class="sidebar-content">
+                    <p>
+                        <strong>Nama Lengkap</strong>
+                        Intan Maulidiya
+                    </p>
+                    <p>
+                        <strong>NIM</strong>
+                        F3401241022
+                    </p>
+                    <p>
+                        <strong>Asal Daerah</strong>
+                        Malang, Jawa Timur
+                    </p>
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <h2>Kontak</h2>
+                <div class="sidebar-content">
+                    <a href="https://instagram.com/intannmaulidiya" class="social-link" target="_blank">
+                        📷 Instagram
+                        <span style="display: block; font-size: 0.85em; margin-top: 5px; opacity: 0.9;">@intannmaulidiya</span>
+                    </a>
+                    <a href="https://linkedin.com/in/intan-maulidiya" class="social-link" target="_blank">
+                        💼 LinkedIn
+                        <span style="display: block; font-size: 0.85em; margin-top: 5px; opacity: 0.9;">linkedin.com/in/intan-maulidiya</span>
+                    </a>
+                    <div class="social-link">
+                        ✉️ Email
+                        <span style="display: block; font-size: 0.85em; margin-top: 5px; opacity: 0.9;">intanmaulidiya@apps.ipb.ac.id</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <section class="main-section">
+                <h2>Hobi</h2>
+                <span class="hobby-item" onclick="showMoney()">Menghabiskan uang</span>
+            </section>
+
+            <section class="main-section">
+                <h2>Video </h2>
+                <div class="video-container">
+                    <video autoplay muted loop playsinline controls>
+                        <source src="video.mp4" type="video/mp4">
+                        Browser Anda tidak mendukung tag video.
+                    </video>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script>
+        function showMoney() {
+            const money = document.createElement('div');
+            money.innerHTML = '💸';
+            money.style.position = 'fixed';
+            money.style.left = Math.random() * window.innerWidth + 'px';
+            money.style.top = '0px';
+            money.style.fontSize = '50px';
+            money.style.pointerEvents = 'none';
+            money.style.zIndex = '9999';
+            money.style.transition = 'all 2s ease-in';
+            
+            document.body.appendChild(money);
+            
+            setTimeout(() => {
+                money.style.top = window.innerHeight + 'px';
+                money.style.opacity = '0';
+            }, 100);
+            
+            setTimeout(() => {
+                money.remove();
+            }, 2100);
+        }
+    </script>
+</body>
+</html>

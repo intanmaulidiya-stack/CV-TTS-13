@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #ffb3d9 0%, #e998c7 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: white;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    min-height: 600px;
+}
+
+.sidebar {
+    background: linear-gradient(180deg, #ddd239 0%, #caa80e 100%);
+    color: white;
+    padding: 40px 30px;
+}
+
+.profile-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid white;
+    margin: 0 auto 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.profile-section h1 {
+    font-size: 1.8em;
+    margin-bottom: 8px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.profile-section .nim {
+    font-size: 0.95em;
+    opacity: 0.9;
+    letter-spacing: 1px;
+}
+
+.sidebar-section {
+    margin-bottom: 35px;
+}
+
+.sidebar-section h2 {
+    font-size: 1.3em;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.sidebar-content {
+    line-height: 1.8;
+}
+
+.sidebar-content p {
+    margin-bottom: 8px;
+}
+
+.sidebar-content strong {
+    display: block;
+    font-size: 0.9em;
+    opacity: 0.8;
+    margin-bottom: 3px;
+}
+
+.social-link {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    transition: all 0.3s;
+    font-size: 0.95em;
+}
+
+.social-link:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateX(5px);
+}
+
+.main-content {
+    padding: 50px 40px;
+    background: white;
+}
+
+.main-section {
+    margin-bottom: 40px;
+}
+
+.main-section h2 {
+    color: #ff69b4;
+    font-size: 1.6em;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #ff69b4;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.hobby-item {
+    background: linear-gradient(135deg, #f84aea 0%, #ff00ff 100%);
+    color: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-size: 1.1em;
+    display: inline-block;
+    box-shadow: 0 4px 15px rgba(255, 105, 180, 0.3);
+}
+
+.video-container {
+    margin-top: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    border: 3px solid #ff69b4;
+}
+
+video {
+    width: 100%;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        padding: 30px 20px;
+    }
+
+    .main-content {
+        padding: 30px 20px;
+    }
+}
+.hobby-item {
+    background: linear-gradient(135deg, #f84aea 0%, #ff00ff 100%);
+    color: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-size: 1.1em;
+    display: inline-block;
+    box-shadow: 0 4px 15px rgba(255, 105, 180, 0.3);
+    cursor: pointer;
+}
+
+.hobby-item:hover {
+    transform: scale(1.05);
+}
